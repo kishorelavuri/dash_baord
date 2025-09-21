@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dash Board</title>
+    <link rel="stylesheet" href="dash_board.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <div id="dashbaord_container">
+        <div id="header">
+            <div id="logo"></div>
+            <div id="nav">
+                <ul>
+                    <li id="dashboard_list_item">Dashboard</li>
+                    <li>Project</li>
+                    <li>Clients</li>
+                    <li>Quater</li>
+                    <li>Meeting Schedules</li>
+                    <li>Notes</li>
+                </ul>
+            </div>
+            <div id="extra_info">
+                <ul>
+                    <li class="extra_info_list" id="notification_item">
+                        <i class="fa-regular fa-bell" style="color: #B197FC;"></i>
+                    </li>
+                    <li class="extra_info_list" id="setting_item">
+                        <i class="fa-solid fa-gear" style="color: #74C0FC;"></i>
+                    </li>
+                    <li class="extra_info_list" id="profile_item">
+                        <i class="fa-regular fa-user" style="color: #63E6BE;"></i>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="over_view_container">
+            <div id="search_input">
+                <input type="text" id="search_something" placeholder="Search something">
+            </div>
+            <div class="project-stats">
+                <div class="project-label">Total Project Deals</div>
+                <div class="project-value">1,200+</div>
+                <div class="project-change">
+                    500% <i class="fa-solid fa-arrow-up" style="color: #63E6BE;"></i>
+                </div>
+            </div>
+            <div class="project-stats">
+                <div class="project-label">Total clients</div>
+                <div class="project-value">3,000</div>
+                <div class="project-change">
+                    12% <i class="fa-solid fa-arrow-down" style="color: red;"></i>
+                </div>
+            </div>
+            <div class="project-stats">
+                <div class="project-label">Total quests</div>
+                <div class="project-value">75+</div>
+                <div class="project-change">
+                    29% <i class="fa-solid fa-arrow-up" style="color: #63E6BE;"></i>
+                </div>
+            </div>
+        </div>
+
+        <div id="integration_scope">
+            <div id="integration_container">
+                <div id="integration_info">
+                    <div id="integration_info_text">Integration Tools</div>
+                    <div id="integration_info_plus_logo"><i class="fa-solid fa-plus"></i></div>
+                </div>
+                <div id="Response_time_graph">
+                    <div id="Response_time">
+                        <div class="project-label">Response Rate</div>
+                        <div class="project-value">1,374+</div>
+                        <div class="project-change">
+                            500% <i class="fa-solid fa-arrow-up" style="color: #63E6BE;"></i>
+                        </div>
+                    </div>
+                    <div id="Response_graph">
+                        <canvas id="myChart"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div id="dashboard_cards_container">
+                <!-- Manage Quotes -->
+                <div class="dashboard-card orange-card">
+                    <div class="card-header">
+                        <span>Manage Quotes</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    <button class="create-btn">Create New</button>
+                    <div class="card-value">127</div>
+                    <div class="card-subtitle">Average in month</div>
+                </div>
+
+                <!-- Meeting Notes -->
+                <div class="dashboard-card white-card">
+                    <div class="card-header">
+                        <span>Meeting Notes</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="meeting-note">
+                        <div class="note-time">2h ago</div>
+                        <div class="note-text">
+                            Brainstorming for Product Development
+                            <div class="note-project">Meta Project</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Most Clients by Country -->
+                <div class="dashboard-card white-card">
+                    <div class="card-header">
+                        <span>Most Clients by Country</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    <div class="country-info">
+                        <img src="../dashBoard/assets/Images/usa_image.jpg" alt="USA" class="country-flag">
+                        <div class="country-data">
+                            <span class="client-count">48</span>
+                            <span class="country-name">United States</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</body>
+
+</html>
